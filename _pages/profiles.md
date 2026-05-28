@@ -40,12 +40,6 @@ profiles:
     more_info: >
       <p> PhD Student</p>
   - align: left
-    image: marta.png
-    content: about_marta.md
-    image_circular: false 
-    more_info: >
-      <p> PhD Student</p>
-  - align: left
     image: defne.png
     content: about_defne.md
     image_circular: false 
