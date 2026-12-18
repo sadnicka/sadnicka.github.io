@@ -4,4 +4,4 @@ date: 2025-12-11 07:59:00-0400
 inline: true
 related_posts: false
 ---
-At [Advances in Motor Learning II](https://uobevents.eventsair.com/advances-in-motor-learning-ii/) (11–12 December), Mireia and Issi presented _Decoding Rating Scales in Movement Disorders_, while Marta and Iván summarised ongoing work on _Building Scalable Tech for Human Behavioural Sampling_. Anna gave a **keynote** on task-specific dystonia and took part in a **panel discussion** on how to better integrate modern ML methods and technologies into human motor science in health and disease.
+At [Advances in Motor Learning II](https://uobevents.eventsair.com/advances-in-motor-learning-ii/), Mireia and Issi presented _Decoding Rating Scales in Movement Disorders_, while Marta and Iván summarised ongoing work on _Building Scalable Tech for Human Behavioural Sampling_. Anna gave a **keynote** on task-specific dystonia and took part in a **panel discussion** on how to better integrate modern ML methods and technologies into human motor science in health and disease.
