@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Presented work at the research meeting of the [Unit of Functional Neurosurgery at Queen Square](https://www.ucl.ac.uk/brain-sciences/ion/research/research-departments/department-clinical-and-movement-neurosciences/centres-and-projects/unit-functional-neurosurgery?googsrc=ai-uk) to discuss collaborative projects.
+Presented our work at the research meeting of the [Unit of Functional Neurosurgery at Queen Square](https://www.ucl.ac.uk/brain-sciences/ion/research/research-departments/department-clinical-and-movement-neurosciences/centres-and-projects/unit-functional-neurosurgery?googsrc=ai-uk) to discuss collaborative projects.
