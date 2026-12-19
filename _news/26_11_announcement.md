@@ -4,4 +4,4 @@ date: 2026-11-07 07:59:00-0400
 inline: true
 related_posts: false
 ---
-At the Congresso de Neurologia 2026 in Porto, Anna delivered a keynote on “Towards a quantitative science of movement disorders”, alongside keynotes from Juan Gallego and Rui M. Costa.
+At the Congresso de Neurologia in Porto, Anna delivered a keynote on “Towards a quantitative science of movement disorders”, alongside keynotes from Juan Gallego and Rui M. Costa.
