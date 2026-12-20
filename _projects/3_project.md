@@ -2,7 +2,7 @@
 layout: page
 title: units of rehabilitation
 description: physiotherapy and dystonia
-img: assets/img/3_rehab_mono.jpg
+img: assets/img/martens-05.png
 importance: 3
 category: rehabilitation
 

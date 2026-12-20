@@ -2,7 +2,7 @@
 layout: page
 title: computing phenotype in movement disorders
 description: learning invariant features, characterising variability
-img: assets/img/1_compute_mono.jpg
+img: assets/img/martens-01.png
 importance: 1
 category: phenomenology
 related_publications: false

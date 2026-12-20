@@ -2,7 +2,7 @@
 layout: page
 title: bridging pixel precision and clinical intuition
 description: quantification of movement disorders
-img: assets/img/2_pixel_mono.jpg
+img: assets/img/martens-02.png
 importance: 2
 category: phenomenology
 

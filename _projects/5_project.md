@@ -2,7 +2,7 @@
 layout: page
 title: task-specific dystonia
 description: how motor control science informs management
-img: assets/img/5_tsdys_mono.jpg
+img: assets/img/martens-03.png
 importance: 5
 category: dystonia
 giscus_comments: false
