@@ -5,11 +5,11 @@ layout: default
   <header class="post-header{% if page.header_logo %} text-center{% endif %}">
     {% if page.header_logo %}
       <div{% if page.header_logo_dark %} class="only-light"{% endif %}>
-        <img class="img-fluid d-block mx-auto mb-4" src="{{ page.header_logo | relative_url }}" alt="{{ page.header_logo_alt | escape }}" width="400">
+        <img class="img-fluid d-block mx-auto mb-4" src="{{ page.header_logo | relative_url | bust_file_cache }}" alt="{{ page.header_logo_alt | escape }}" width="400">
       </div>
       {% if page.header_logo_dark %}
         <div class="only-dark">
-          <img class="img-fluid d-block mx-auto mb-4" src="{{ page.header_logo_dark | relative_url }}" alt="{{ page.header_logo_alt | escape }}" width="400">
+          <img class="img-fluid d-block mx-auto mb-4" src="{{ page.header_logo_dark | relative_url | bust_file_cache }}" alt="{{ page.header_logo_alt | escape }}" width="400">
         </div>
       {% endif %}
     {% endif %}
