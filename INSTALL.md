@@ -160,6 +160,12 @@ $ bundle exec jekyll build
 which will (re-)generate the static webpage in the `_site/` folder.
 Then simply copy the contents of the `_site/` directory to your hosting server.
 
+If the build reports `invalid byte sequence in US-ASCII`, use a UTF-8 locale, for example on macOS:
+
+```bash
+$ LC_ALL=en_US.UTF-8 bundle exec jekyll build
+```
+
 If you also want to remove unused css classes from your file, run:
 
 ```bash

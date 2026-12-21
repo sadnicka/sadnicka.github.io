@@ -1,3 +1,3 @@
-Iván Varela is a Research Assistant interested in computational modelling to understand brain function and its disruption in disease. He completed a BSc at the University of Miami and an MSc in Neuroimaging at King’s College London.
+2024-2026 Iván Varela was a Research Assistant in the lab where he played a central role in the lab’s core project to build a large-scale, multimodal dataset in patients with movement disorders. He is now completing a PhD with [Tim West](https://profiles.ucl.ac.uk/45635-timothy-west/about) and [Simon Farmer](https://profiles.ucl.ac.uk/1425-simon-farmer) studying ataxia.  
 
-He is currently based at the Gatsby Computational Neuroscience Unit and the Department of Clinical Movement Neurosciences at UCL, where he plays a central role in the lab’s core project to build a large-scale, multimodal dataset in patients with movement disorders. His work spans data collection, processing, and analysis, supporting statistical characterisation of features across multiple levels of abstraction.
+

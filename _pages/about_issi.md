@@ -1,3 +1,3 @@
-Isobel Platt is a Clinical Research Fellow in movement disorders. She completed her undergraduate medical training at UCL and has returned to undertake a PhD on DYT*-TOR1A* Dystonia. 
+[Isobel Platt](https://profiles.ucl.ac.uk/100148-isobel-platt?googsrc=ai-uk) is a Clinical Research Fellow in movement disorders. She completed her undergraduate medical training at UCL and has returned to undertake a PhD on DYT*-TOR1A* Dystonia. 
 
-Her project aims to develop quantitative phenotyping of patients with DYT*-TOR1A* dystonia and those with non-genetic dystonia through high-density electromyography (HDEMG) and magnetoencephalography (MEG). The work is a collaboration between the Department of Clinical Neurosciences and the Wellcome Centre for Human Neuroimaging. 
+Her PhD investigates neural and kinematic signatures underpinning genetic and task-based dystonias using techniques, such as optically pumped magnetometers (OPMs), qMRI and motion capture.

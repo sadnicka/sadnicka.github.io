@@ -1,3 +1,1 @@
-Mireia Coll is a Research Physiotherapist with an interest in neurological recovery. She completed a BSc in Physiotherapy in Barcelona and an MSc in Nervous System Sciences at Rovira i Virgili University, Spain. She has experience working with neurological patient populations across a range of clinical settings, and subsequently moved into clinical research with neurotechnology companies developing virtual reality and brain–computer interface approaches to stroke rehabilitation.
-
-In 2022, she joined UCL, contributing to the ArmLab led by Nick Ward. She is now part of the CMD Lab, where her work focuses on studying hyperkinetic motor manifestations using multimodal datasets.
+2025-2026 Mireia Coll was a Research Assistant in the lab. In 2022, she joined UCL, contributing to the ArmLab led by Nick Ward. Afer a year with CMD Lab she now works with [Laura Salisbury](https://www.junemovement.com/#technology) in stroke rehabilitation.  
