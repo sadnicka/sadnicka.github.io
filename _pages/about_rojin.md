@@ -1,0 +1,1 @@
+Rojin Zahaki is a fifth-year medical student at UCL and student research assistant.  She is interested in neurology and was the 2025-2026 AcaMedics specialty co-ordinator.  Rojin has helped recruit a team of 15 medical students who are annotating motion capture data within the lab.
